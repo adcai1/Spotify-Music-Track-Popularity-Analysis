@@ -63,33 +63,13 @@ Head of merged dataframe with the columns track_name, track_popularity, track_ge
 
 ### Distribution of Popularity Scores
 
-<iframe
-    src="assets/popularity_distribution1.html"
-    width="800"
-    height="600"
-    frameborder="0">
-</iframe>
+![Popularity distribution chart 1](assets/popularity_distribution1.png)
 
-<iframe
-    src="assets/popularity_distribution2.html"
-    width="800"
-    height="600"
-    frameborder="0">
-</iframe>
+![Popularity distribution chart 2](assets/popularity_distribution2.png)
 
-<iframe
-    src="assets/popularity_distribution3.html"
-    width="800"
-    height="600"
-    frameborder="0">
-</iframe>
+![Popularity distribution chart 3](assets/popularity_distribution3.png)
 
-<iframe
-    src="assets/popularity_distribution4.html"
-    width="800"
-    height="600"
-    frameborder="0">
-</iframe>
+![Popularity distribution chart 4](assets/popularity_distribution4.png)
 
 
 Track popularity is highly right-skewed, with a substantial spike at zero. Approximately **14.05% of tracks** and **43.09% of artists** have popularity scores equal to zero. This suggests that a large portion of songs and artists receive little measurable engagement on Spotify.
@@ -100,12 +80,7 @@ Because popularity is the primary outcome of interest, these zero-valued observa
 
 ### Track Popularity Across Genres
 
-<iframe
-    src="assets/track_pop_genre.html"
-    width="800"
-    height="600"
-    frameborder="0">
-</iframe>
+![Track popularity across genres](assets/track_pop_genre.png)
 
 Popularity distributions differ across genres. EDM and Hip-Hop tracks tend to exhibit higher median popularity, while Rock and Country contain a larger proportion of low-popularity tracks. These differences suggest that genre may be useful in predicting track popularity.
 
@@ -150,12 +125,7 @@ A permutation test using Total Variation Distance (TVD) produced:
 
 Because the p-value is extremely small, I reject the null hypothesis and conclude that tempo missingness depends on track genre.
 
-<iframe
-    src="assets/temp_dist_plot.html"
-    width="800"
-    height="600"
-    frameborder="0">
-</iframe>
+![Permutation distribution of TVD](assets/temp_dist_plot.png)
 
 ### Does Tempo Missingness Depend on Musical Key?
 
